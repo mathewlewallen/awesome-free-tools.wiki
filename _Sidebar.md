@@ -4,7 +4,7 @@
 
 ---
 
-## 🚀 Getting Started
+## 🚀 [Getting Started](getting-started)
 
 - [What is this list?](Home)
 - [How to Contribute](Contributing)
