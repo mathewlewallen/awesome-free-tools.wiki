@@ -1,5 +1,3 @@
----
-
 ## 🙌 Support This Project
 
 [<img src="https://raw.githubusercontent.com/mathewlewallen/awesome-free-tools/main/.github/logo.svg" align="right" height="160" alt="Cloud Context Logo">](https://www.cloudcontext.cc)
